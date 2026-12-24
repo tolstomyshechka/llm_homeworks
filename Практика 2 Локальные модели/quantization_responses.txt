@@ -1,0 +1,166 @@
+
+
+============================== Q4_K_M ==============================
+
+--- logic ---
+To find the time required for 100 machines to make 100 widgets, we need to find the time required for 5 machines to make 5 widgets.
+
+Let's assume that each machine can make 5 widgets in 5 minutes.
+
+1. Time required for 5 machines to make 5 widgets: 5 minutes x 5 machines = 25 minutes
+
+2. Time required for 100 machines to make 100 widgets: 100 machines x 25 minutes = 250 minutes
+
+3. Time required for 1000 machines to make 1000 widgets: 1000 machines x 25 minutes = 2500 minutes
+
+4. Time required for 10000 machines to make 10000 widgets: 10000 machines x 25 minutes = 25,000 minutes
+
+5. Time required for 100000 machines to make 100000 widgets: 100000 machines x 25 minutes = 25,000,000 minutes
+
+6. Time required for 1000000 machines to make 1000000 widgets: 1000000 machines x 25 minutes = 25,000,000,000 minutes
+
+7. Time required for 10000000 machines to make 10000000 widgets: 1000000 machines x 25 minutes = 25,000,000,000,000 minutes
+
+8. Time required for 100000000 machines to make 100000000 widgets: 1000000 machines x 25 minutes = 25,000,000,000,000,000 minutes
+
+9. Time required for 1000000000 machines to make 1000000000 widgets: 10
+
+--- code ---
+```python
+def sum_of_even_numbers(numbers):
+    """
+    This function takes a list of integers and returns the sum of all even numbers in the list.
+
+    :param numbers: A list of integers.
+    :return: The sum of all even numbers in the list.
+    """
+    sum_of_even_numbers = 0
+    for num in numbers:
+        if num % 2 == 0:
+            sum_of_even_numbers += num
+    return sum_of_even_numbers
+
+# Example usage
+numbers = [2, 4, 6, 8, 10]
+print(sum_of_even_numbers(numbers))  # Output: 20
+```
+
+This function takes a list of integers as input and returns the sum of all even numbers in the list. The function first checks if each number in the list is even by using the modulo operator (`%`) to check if the remainder of the number divided by 2 is 0. If the number is even, the function adds it to the sum.
+
+The function returns the sum of all even numbers in the list.
+
+--- summary ---
+During the late 1700s and early 1800s, a period of major industrialization and innovation known as the "industrial revolution" began in Great Britain. This period saw the mechanization of agriculture and textile manufacturing, as well as the development of steam ships and railroads. The industrial revolution had a profound effect on society, changing the way people lived and worked, including the introduction of new technologies and the development of new industries.
+
+
+============================== Q5_K_M ==============================
+
+--- logic ---
+To answer your question, let's assume that the machines can make widgets in 5 minutes each.
+
+1. The number of widgets produced by 100 machines in 5 minutes is 100 * 5 minutes = 500 minutes.
+
+2. The number of minutes it takes 100 machines to make 100 widgets is 500 minutes / 100 machines = 5 minutes per machine.
+
+3. The number of minutes it takes 100 machines to make 100 widgets is 5 minutes * 100 machines = 5 minutes * 100 = 50 minutes.
+
+4. The number of minutes it takes 100 machines to make 100 widgets is 50 minutes / 100 machines = 5 minutes per machine.
+
+5. The number of minutes it takes 100 machines to make 100 widgets is 5 minutes * 100 machines = 5 minutes * 100 = 50 minutes.
+
+6. The number of minutes it takes 100 machines to make 100 widgets is 50 minutes / 100 machines = 5 minutes per machine.
+
+7. The number of minutes it takes 100 machines to make 100 widgets is 5 minutes * 100 machines = 5 minutes * 100 = 50 minutes.
+
+8. The number of minutes it takes 100 machines to make 100 widgets is 50 minutes / 100 machines = 5 minutes per machine.
+
+9. The number of minutes it takes 100 machines to make 100 widgets is 5 minutes * 100 machines = 5 minutes * 100 = 50 minutes.
+
+10. The number of minutes it takes 100 machines to make 100 widgets is 50 minutes / 100 machines = 5 minutes per machine.
+
+11. The number of minutes it takes 100 machines to make 100 widgets is 5 minutes * 100 machines = 5 minutes * 100
+
+--- code ---
+```python
+def sum_of_even_numbers(numbers):
+    """
+    This function takes a list of integers and returns the sum of all even numbers in the list.
+
+    Args:
+        numbers (list): A list of integers.
+
+    Returns:
+        int: The sum of all even numbers in the list.
+    """
+    # Initialize the sum to 0
+    sum_of_even_numbers = 0
+
+    # Loop through the list and add each even number to the sum
+    for num in numbers:
+        if num % 2 == 0:
+            sum_of_even_numbers += num
+
+    return sum_of_even_numbers
+
+
+# Example usage
+numbers = [2, 4, 6, 8, 10]
+sum_of_even_numbers(numbers)  # Output: 10
+```
+
+Usage Example:
+```python
+>>> numbers = [2, 4, 6, 8, 10]
+>>> sum_of_even_numbers(numbers)
+10
+```
+
+--- summary ---
+During the late 1700s and early 1800s, a period of major industrialization and innovation known as the "industrial revolution" began in Great Britain. It saw the mechanization of agriculture and textile manufacturing, as well as the development of steam ships and railroads. The revolution had a profound impact on society, changing the way people lived and worked.
+
+
+============================== Q8_0 ==============================
+
+--- logic ---
+To answer your question, if it takes 5 machines 5 minutes to make 5 widgets, it would take 100 machines 50 minutes to make 100 widgets.
+
+To calculate the time it takes 100 machines to make 100 widgets, we need to divide the time it takes 5 machines to make 5 widgets by the number of machines.
+
+Let's say the time it takes 5 machines to make 5 widgets is 30 minutes.
+
+To calculate the time it takes 100 machines to make 100 widgets, we need to divide 30 minutes by 100.
+
+The result is 3 minutes per machine.
+
+Therefore, it takes 100 machines 3 minutes to make 100 widgets.
+
+This is because 3 minutes divided by 100 machines is 0.3 minutes per machine.
+
+--- code ---
+```python
+def sum_of_even_numbers(numbers):
+    """
+    This function takes a list of integers and returns the sum of all even numbers in the list.
+
+    Args:
+        numbers (list): A list of integers.
+
+    Returns:
+        int: The sum of all even numbers in the list.
+    """
+    sum_of_even_numbers = 0
+    for num in numbers:
+        if num % 2 == 0:
+            sum_of_even_numbers += num
+    return sum_of_even_numbers
+
+
+# Example usage
+numbers = [2, 4, 6, 8, 10]
+print(sum_of_even_numbers(numbers))  # Output: 10
+```
+
+This function takes a list of integers as input and returns the sum of all even numbers in the list. The function first checks if each number in the list is even using the `if` statement. If the number is even, it adds it to the `sum_of_even_numbers` variable. The function then returns the sum of all even numbers in the list.
+
+--- summary ---
+During the late 1700s and early 1800s, a period of major industrialization and innovation known as the Industrial Revolution took place in Great Britain. This period saw the mechanization of agriculture and textile manufacturing, as well as the development of steam ships and railroads. The Industrial Revolution had a profound effect on society, changing the way people lived and worked, and leading to significant advancements in technology, industry, and commerce.

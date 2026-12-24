@@ -1,0 +1,6 @@
+file,u_sec,u_chars,u_elements,u_tables,status
+Document 12.docx,17.4607,6491,20,0,ok
+Document 13.docx,0.2722,6281,66,0,ok
+Проекты.pdf,0.0019,0,0,0,ERR: ImportError
+Резюме.pdf,0.0007,0,0,0,ERR: ImportError
+Рефлексия .pdf,0.0006,0,0,0,ERR: ImportError
